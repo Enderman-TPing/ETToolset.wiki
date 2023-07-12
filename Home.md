@@ -14,6 +14,7 @@
 
 **<font size=3>Special thanks to the IDE support of Jetbrains for open-source programmers</font>**<br/><br/>
 Hello there, welcome to ETToolset doc<br/>
+If you do not understand 100% of the doc, try reading javadoc for more information.
 ## Introduction
  A Simple Lib to Shorten and Optimize Your Coding Expression  
 ## Build Method
