@@ -57,10 +57,10 @@ Node newNode=new Node("...");
 node.addChildren(newNode);
 ```
 To get all the children, the `public Node[] getChildren()` will help.
-###trees
+### trees
 The package consists of two classes: `Binary` `MultiTree` and one interface: `Tree`, and the classes are the implementations of the interface.
 So we're not gonna talk much about the classes, but the interface.
-####Tree
+#### Tree
 Whether it is `Binary` or `MultiTree`, they all have:
 * Default constructor with no params
 * `public void setRoot(Object root)`(actually the param should be `Node`) So as to build a tree from the root `Node` that you've declared and set the children
